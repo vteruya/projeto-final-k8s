@@ -1,0 +1,11 @@
+[tag_Role_master]
+k8s-master ansible_host=10.0.1.119
+
+[tag_Role_worker]
+k8s-worker-1 ansible_host=10.0.1.22
+k8s-worker-2 ansible_host=10.0.1.42
+
+[all:vars]
+ansible_user=ubuntu
+ansible_ssh_private_key_file=~/.ssh/ansible_cluster
+ansible_ssh_common_args=-o StrictHostKeyChecking=accept-new
