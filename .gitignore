@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+instance/
+*.db
+
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+terraform/terraform.tfvars
+terraform/crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Temporary downloads and generated files
+tmp/
+
+# Credentials and local secrets
+.env
+*.pem
+*.key
+kubeconfig
+secrets.*
+kubernetes/secret.yaml
