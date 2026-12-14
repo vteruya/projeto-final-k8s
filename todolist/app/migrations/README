@@ -1,0 +1,4 @@
+Flask-Migrate database migrations.
+
+Apply migrations with:
+    flask --app src.app db upgrade
